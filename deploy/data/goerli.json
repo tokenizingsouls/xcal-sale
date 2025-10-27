@@ -1,0 +1,628 @@
+{
+    "totals": {
+        "purchasedTokens": "220667.551906200828607909",
+        "contributedUSD": "110333.7759531004143039545"
+    },
+    "userData": {
+        "0x369d2959438e1a9bd7a1662bc3e08070640aa997": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xa5e3d6492690cdbd2c90f7a769e1e3011dc80eab": {
+            "purchasedTokens": "2283.323100434475801788",
+            "contributedUSD": "1141.661550217237900894",
+            "ethValueUSD": "1141.661550217237900894",
+            "ethTokens": "2283.323100434475801788",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xb0c36cdc1e9bff41049ed0f60270a19850bef1b3": {
+            "purchasedTokens": "197.57431685628",
+            "contributedUSD": "98.78715842814",
+            "ethValueUSD": "98.78715842814",
+            "ethTokens": "197.57431685628",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xc18752a3595c9bd89b22c117499579deab57a598": {
+            "purchasedTokens": "116.09000025250181125",
+            "contributedUSD": "58.045000126250905625",
+            "ethValueUSD": "58.045000126250905625",
+            "ethTokens": "116.09000025250181125",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xd863f699b49f0a1d62142a2e5914f08b1620583f": {
+            "purchasedTokens": "1474.43520042",
+            "contributedUSD": "737.21760021",
+            "ethValueUSD": "737.21760021",
+            "ethTokens": "1474.43520042",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x000000005692889cb391feb2095cb025c24b2210": {
+            "purchasedTokens": "20642.09280588",
+            "contributedUSD": "10321.04640294",
+            "ethValueUSD": "10321.04640294",
+            "ethTokens": "20642.09280588",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xfc87fa4f8cfda40afd004e16b84d12a70068a41a": {
+            "purchasedTokens": "334.498409751835045617",
+            "contributedUSD": "167.2492048759175228085",
+            "ethValueUSD": "167.2492048759175228085",
+            "ethTokens": "334.498409751835045617",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x578768d2c7c5beb60cccfc148a563c8378e281ec": {
+            "purchasedTokens": "3000",
+            "contributedUSD": "1500",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "3000"
+        },
+        "0x2eb5e41673506c9acfc94b665bd0ca5b5f7335f9": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x822e0195e1281cedd71721bf6ea27fadd1bc4232": {
+            "purchasedTokens": "4275.862081218",
+            "contributedUSD": "2137.931040609",
+            "ethValueUSD": "2137.931040609",
+            "ethTokens": "4275.862081218",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x30c3fDF579F8A0DAbbeE9AEFdaf64AAa39113260": {
+            "purchasedTokens": "2.94887040084",
+            "contributedUSD": "1.47443520042",
+            "ethValueUSD": "1.47443520042",
+            "ethTokens": "2.94887040084",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xf1a87c80321874f6dedb8937464e44e1d8a93fac": {
+            "purchasedTokens": "1009.722304",
+            "contributedUSD": "504.861152",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "1009.722304",
+            "usdcTokens": "0"
+        },
+        "0xe139e13cc08a1e84b58ae8eab584ca98661ef9ba": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x0da86ee66865530e9c362949a58a1592a3795b59": {
+            "purchasedTokens": "2005.2318725712",
+            "contributedUSD": "1002.6159362856",
+            "ethValueUSD": "1002.6159362856",
+            "ethTokens": "2005.2318725712",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x18409509614d9ae1d27797e65eba4d9cef7c3e7c": {
+            "purchasedTokens": "401.059425404472640132",
+            "contributedUSD": "200.529712702236320066",
+            "ethValueUSD": "200.529712702236320066",
+            "ethTokens": "401.059425404472640132",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xc0fbfa23e3cdebdbfd693ff4e10db8c1512d34aa": {
+            "purchasedTokens": "280.1426880798",
+            "contributedUSD": "140.0713440399",
+            "ethValueUSD": "140.0713440399",
+            "ethTokens": "280.1426880798",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x7cf43a9a07a8200ab2d1a7f486afc080e6686c05": {
+            "purchasedTokens": "1769.322240504",
+            "contributedUSD": "884.661120252",
+            "ethValueUSD": "884.661120252",
+            "ethTokens": "1769.322240504",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x714d7baf5067855eba892296b6c6d94a09857010": {
+            "purchasedTokens": "1998",
+            "contributedUSD": "999",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "1998"
+        },
+        "0xe2e3a7d593d3dce5b2facf649a4c803ce07cf470": {
+            "purchasedTokens": "2000",
+            "contributedUSD": "1000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "2000"
+        },
+        "0xde448eeae50f64d495cdb24de25666ebe421cf77": {
+            "purchasedTokens": "5294.656337318728524896",
+            "contributedUSD": "2647.328168659364262448",
+            "ethValueUSD": "2647.328168659364262448",
+            "ethTokens": "5294.656337318728524896",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x4df14bce10a5ec2e051df9088a88f8d69d67d5f4": {
+            "purchasedTokens": "148.188",
+            "contributedUSD": "74.094",
+            "ethValueUSD": "74.094",
+            "ethTokens": "148.188",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x23e04d194ebcbfea0d581211a5c60a2059a749b4": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x7568614a27117eeeb6e06022d74540c3c5749b84": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x5433c3f4d872afec05827f3edbb38b1b097296b7": {
+            "purchasedTokens": "1000",
+            "contributedUSD": "500",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "1000"
+        },
+        "0x24294915f8b5831d710d40c277916edc0fa0ec39": {
+            "purchasedTokens": "747.29",
+            "contributedUSD": "373.645",
+            "ethValueUSD": "373.645",
+            "ethTokens": "747.29",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x35d1d7ddaa613234a93a10001efd956ca9ff6bd1": {
+            "purchasedTokens": "7472.9",
+            "contributedUSD": "3736.45",
+            "ethValueUSD": "3736.45",
+            "ethTokens": "7472.9",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x2ede91c70674cd12dc07fc4343c21c24627bb83d": {
+            "purchasedTokens": "290",
+            "contributedUSD": "145",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "290"
+        },
+        "0xbfdc0f82c5dcae0537981041442b1742c3e1a6f1": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x5592f089cf66a1199afaea4af7d76b85d4de5957": {
+            "purchasedTokens": "296.676",
+            "contributedUSD": "148.338",
+            "ethValueUSD": "148.338",
+            "ethTokens": "296.676",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xe13c5bb07389ee2da2e20ddf317b7af8bd55940e": {
+            "purchasedTokens": "296.676",
+            "contributedUSD": "148.338",
+            "ethValueUSD": "148.338",
+            "ethTokens": "296.676",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x9be6c73bc74bbe67f2f26c84012814e2832a5bd3": {
+            "purchasedTokens": "1532.374542002524146591",
+            "contributedUSD": "766.1872710012620732955",
+            "ethValueUSD": "766.1872710012620732955",
+            "ethTokens": "1532.374542002524146591",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xee5ce06accce11bc77c5a93723c8032d9108f22d": {
+            "purchasedTokens": "1000",
+            "contributedUSD": "500",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "1000"
+        },
+        "0x3b2534b8ea1f9a8bf9d9915b91bae673d161f2a5": {
+            "purchasedTokens": "2048.2636979424",
+            "contributedUSD": "1024.1318489712",
+            "ethValueUSD": "1024.1318489712",
+            "ethTokens": "2048.2636979424",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x82fe086e1149e41d696d5cabf49e35c88d0ba186": {
+            "purchasedTokens": "2967.63951356",
+            "contributedUSD": "1483.81975678",
+            "ethValueUSD": "1483.81975678",
+            "ethTokens": "2967.63951356",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xcffb3b2f610986cf5499d86e5fde0052f05fe967": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x8c759953fb0dbf18b73335ddb4e797567a918f36": {
+            "purchasedTokens": "900",
+            "contributedUSD": "450",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "900",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x3d0ca15335401e1961f61813cca53152fe426d88": {
+            "purchasedTokens": "1156.384688368",
+            "contributedUSD": "578.192344184",
+            "ethValueUSD": "578.192344184",
+            "ethTokens": "1156.384688368",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xb546f3a494f6a094a39118005fe87cad44049bcb": {
+            "purchasedTokens": "291.565626",
+            "contributedUSD": "145.782813",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "291.565626"
+        },
+        "0x5dca7bad26550b04a2d6911ba64bb7e7bdd67787": {
+            "purchasedTokens": "200",
+            "contributedUSD": "100",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "200"
+        },
+        "0x61a76d14884d9f1dd72af43f0f2908c89ee604a5": {
+            "purchasedTokens": "1266.1915557564",
+            "contributedUSD": "633.0957778782",
+            "ethValueUSD": "633.0957778782",
+            "ethTokens": "1266.1915557564",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x9dcc35ae915926f7f5e8c624254d91f755d55b71": {
+            "purchasedTokens": "73800",
+            "contributedUSD": "36900",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "73800"
+        },
+        "0x3de9dc1065939bb29e447e494137472edac07af9": {
+            "purchasedTokens": "2000",
+            "contributedUSD": "1000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "2000"
+        },
+        "0xd4400ea773c614a8859463f2e31ec90852d216f5": {
+            "purchasedTokens": "2000",
+            "contributedUSD": "1000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "2000",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x51fe111f9a9b1c06c6ca4df6605e44d115e06a0a": {
+            "purchasedTokens": "2064.246390505370637635",
+            "contributedUSD": "1032.1231952526853188175",
+            "ethValueUSD": "1032.1231952526853188175",
+            "ethTokens": "2064.246390505370637635",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x39e42acb1117436f94e8e1fef44a2a1eaa8b583a": {
+            "purchasedTokens": "2000",
+            "contributedUSD": "1000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "2000",
+            "usdcTokens": "0"
+        },
+        "0x9024b138f4d7df2cb8bf1791dd17816ba975c879": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x942b5765b0e5bdc704a6f953f60b72368cd02236": {
+            "purchasedTokens": "460.83",
+            "contributedUSD": "230.415",
+            "ethValueUSD": "230.415",
+            "ethTokens": "460.83",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xaa4f982c1bee0cb94e9125eaa96ca87611874fb9": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x00ca340d789f00d4c978b236606c3105a09254f8": {
+            "purchasedTokens": "8",
+            "contributedUSD": "4",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "8"
+        },
+        "0x1808168b970c63ab07b4c0a9819031f1f6574e30": {
+            "purchasedTokens": "6.37568",
+            "contributedUSD": "3.18784",
+            "ethValueUSD": "3.18784",
+            "ethTokens": "6.37568",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x8a6ab47b1b794275c9e4d931e1f096de117d775c": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x14df40586e0f2ca5ca222db0dac8df2f4c5b1aab": {
+            "purchasedTokens": "764.155",
+            "contributedUSD": "382.0775",
+            "ethValueUSD": "382.0775",
+            "ethTokens": "764.155",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xda3605d79bc9e6ddef9bc8166c922cf7fd7c01a0": {
+            "purchasedTokens": "644.803549616",
+            "contributedUSD": "322.401774808",
+            "ethValueUSD": "322.401774808",
+            "ethTokens": "644.803549616",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x3522fb8d7012d4bfb8b57fb157988d517412d929": {
+            "purchasedTokens": "316.972807612",
+            "contributedUSD": "158.486403806",
+            "ethValueUSD": "158.486403806",
+            "ethTokens": "316.972807612",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x6839cb180874ce49912e2d42024d89ba5e1e49f5": {
+            "purchasedTokens": "4000",
+            "contributedUSD": "2000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "4000",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xf55f7da2eea3d903abfeac99367ab38a1aaf6a10": {
+            "purchasedTokens": "5018.87316",
+            "contributedUSD": "2509.43658",
+            "ethValueUSD": "2509.43658",
+            "ethTokens": "5018.87316",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x76574781fb8d68607e42d3bef0a5207665a8388e": {
+            "purchasedTokens": "2533.645284336",
+            "contributedUSD": "1266.822642168",
+            "ethValueUSD": "1266.822642168",
+            "ethTokens": "2533.645284336",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0x48e9e2f211371bd2462e44af3d2d1aa610437f82": {
+            "purchasedTokens": "1573.94",
+            "contributedUSD": "786.97",
+            "ethValueUSD": "786.97",
+            "ethTokens": "1573.94",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xc6c8aecb1d9ca59a09d691cda8539992655dbfb3": {
+            "purchasedTokens": "33042.21341631",
+            "contributedUSD": "16521.106708155",
+            "ethValueUSD": "16521.106708155",
+            "ethTokens": "33042.21341631",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xa8f4d199a01b446be88bbfd5fbb0c16b9e77cf46": {
+            "purchasedTokens": "15734.3873411",
+            "contributedUSD": "7867.19367055",
+            "ethValueUSD": "7867.19367055",
+            "ethTokens": "15734.3873411",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        },
+        "0xfe41f645ea5e3bd1bf88ff0d6be0c448bdc9e59b": {
+            "purchasedTokens": "6000",
+            "contributedUSD": "3000",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "6000"
+        },
+        "0x1e91c580874fe6795b96fb83e333285e5e74a445": {
+            "purchasedTokens": "0",
+            "contributedUSD": "0",
+            "ethValueUSD": "0",
+            "ethTokens": "0",
+            "daiTokens": "0",
+            "fraxTokens": "0",
+            "usdtTokens": "0",
+            "usdcTokens": "0"
+        }
+    }
+}

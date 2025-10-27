@@ -1,0 +1,21 @@
+ChainID = '421611'
+ChainType = 'arbitrum'
+LinkContractAddress = "0x615fBe6372676474d9e6933d310469c9b68e9726"
+OCR.ContractConfirmations = 1
+
+[GasEstimator]
+BumpThreshold = 0
+Mode = 'FixedPrice'
+PriceDefault = '0.1 gwei'
+PriceMax = '0.1 gwei'
+PriceMin = '0.1 gwei'
+FeeCapDefault = '0.1 gwei'
+
+[GasEstimator.BlockHistory]
+BlockHistorySize = 0
+
+[HeadTracker]
+BlockEmissionIdleWarningThreshold = '0'
+
+[NodePool]
+NoNewHeadsThreshold = '0'

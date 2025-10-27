@@ -1,0 +1,17 @@
+{
+    "DAI": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1",
+    "FRAX": "0x17FC002b466eEc40DaE837Fc4bE5c67993ddBd6F",
+    "USDC": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+    "USDT": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+    "ethOracle": "0x639Fe6ab55C921f74e7fac1ee960C0B6293ba612",
+    "sbtMetadataUri": "ipfs://QmVzkAcrz5EkCBtnARK674NHbhp1psFp4NbkADka2LkWR1",
+    "totalTokenLimit": "2680892.151659448488121361",
+    "publicRoundStartTimestamp": "1662487200",
+    "publicRoundEndTimestamp": "1664301600",
+    "multisig": "0x5f49174FdEb42959f3234053b18F5c4ad497CC55",
+    "sbt": "0xBa77533bAeAdcab53D0E6c72CD6A5408fEeEBf65",
+    "discountedRound": "0xa3ffA4d60e850AD51f882e815937d8eB605f18c3",
+    "publicRound": "0x53Aa8Bc03B7Ac1d2E071536F14d757E060e1F217",
+    "vestingStart": "1667764800",
+    "XCAL": "0x0000000000000000000000000000000000000000"
+}
